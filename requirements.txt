@@ -1,0 +1,9 @@
+# btc_volatility_options_bot - dependencies
+# Minimal set for architecture phase; add as needed for Deribit, etc.
+
+# Core
+# python-dotenv>=1.0.0
+# pydantic>=2.0.0
+
+# Testing
+pytest>=7.0.0
